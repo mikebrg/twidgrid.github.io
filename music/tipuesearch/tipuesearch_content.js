@@ -1,6 +1,14 @@
 
 var tipuesearch = {"pages": [
 
+{"title": "	Out Of My Mind	", "text": "	Out Of My Mind is a song by Kanye West released in 2026	", "img": "img/	Out Of My MindKanye West2026.png	", "tags": "		", "note": "		", "url": "	2026.html#:~:text=Out Of My Mind	"},
+{"title": "	Run Away With Me	", "text": "	Run Away With Me is a song by Carly Rae Jepsen released in 2015	", "img": "img/	Run Away With MeCarly Rae Jepsen2015.png	", "tags": "		", "note": "		", "url": "	2015.html#:~:text=Run Away With Me	"},
+{"title": "	Step Into Christmas	", "text": "	Step Into Christmas is a song by Elton John & CMAT released in 2026	", "img": "img/	Step Into ChristmasElton John & CMAT2026.png	", "tags": "		", "note": "		", "url": "	2026.html#:~:text=Step Into Christmas	"},
+{"title": "	My Moon My Man	", "text": "	My Moon My Man is a song by FINNEAS released in 2026	", "img": "img/	My Moon My ManFINNEAS2026.png	", "tags": "		", "note": "		", "url": "	2026.html#:~:text=My Moon My Man	"},
+{"title": "	Real Hasta La Muerte II	", "text": "	Real Hasta La Muerte II is an album by Anuel AA released in 2026	", "img": "img/	RealHastaLaMuerteIIAnuelAA2026.png	", "tags": "		", "note": "		", "url": "	albums2026.html#:~:text=Real Hasta La Muerte II	"},
+{"title": "	Ten Live (2016)	", "text": "	Ten Live (2016) is an album by Pearl Jam released in 2026	", "img": "img/	TenLive(2016)PearlJam2026.png	", "tags": "		", "note": "		", "url": "	albums2026.html#:~:text=Ten Live (2016)	"},
+{"title": "	Someday At Christmas	", "text": "	Someday At Christmas is an album by Stevie Wonder released in 1967	", "img": "img/	SomedayAtChristmasStevieWonder1967.png	", "tags": "		", "note": "		", "url": "	albums1967.html#:~:text=Someday At Christmas	"},
+
 {"title": "	Go Easy	", "text": "	Go Easy is a song by Dua Lipa released in 2026	", "img": "img/	Go EasyDua Lipa2026.png	", "tags": "		", "note": "		", "url": "	2026.html#:~:text=Go Easy	"},
 {"title": "	Just A Woman	", "text": "	Just A Woman is a song by Lainey Wilson released in 2026	", "img": "img/	Just A WomanLainey Wilson2026.png	", "tags": "		", "note": "		", "url": "	2026.html#:~:text=Just A Woman	"},
 {"title": "	Ahh Yea	", "text": "	Ahh Yea is a song by Playboi Carti released in 2026	", "img": "img/	Ahh YeaPlayboi Carti2026.png	", "tags": "		", "note": "		", "url": "	2026.html#:~:text=Ahh Yea	"},
