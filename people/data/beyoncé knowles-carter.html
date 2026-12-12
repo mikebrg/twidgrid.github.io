@@ -1,0 +1,118 @@
+﻿<!DOCTYPE html><html><head><meta http-equiv="Content-Type" content="text/html; charset=utf-8"><title>Beyoncé Knowles-Carter | People</title><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1"><link href="https://fonts.googleapis.com/css?family=Squada+One|Source+Code+Pro|Merriweather:300|Abril+Fatface"rel="stylesheet"><script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script><link href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css"><link rel="stylesheet" href="../../inc/standard.css"><link rel="icon" type="image/x-icon" href="../img/favicon.png"></head><body><div class="cont"><div id="head"><div class="block"><button class="hamburger" onclick="toggleMenu()">☰</button>
+
+<div id="nav"></div>
+<script>
+fetch("../../nav.html")
+  .then(res => res.text())
+  .then(data => {
+    document.getElementById("nav").innerHTML = data;
+  });
+</script>
+
+<script>
+function toggleMenu() {
+  document.getElementById("sidebar").classList.toggle("active");
+  document.getElementById("overlay").classList.toggle("active");
+}
+</script><a href="../../index.html" class="not">
+      <img src="../../img/favicon.png" alt="TwidGrid">
+    </a><a href="../../index.html" class="not"><div class="ban">TwidGrid</div></a><a href="../index.html" class="not"><span class="ban">&#160/ People</span></a></div></div><div class="head"><div class="block" style="padding-top:79px;"><h3>Beyoncé Knowles-Carter</h3><span class="fo-5">Musician and cultural icon pushing conversations around race, feminism, and identity</span><p></p><p></p><div><a class="btn-1" href="../index.html">Home</a>&nbsp;<a class="btn-1"  href="javascript:history.back()">Back</a>&nbsp;<a class="btn-1" href="../search.html">Search</a></div></div>
+        </div>
+        <div class="block-978" style="padding-bottom:39px;">
+            <p>
+            <p>
+            <ul class="responsive-table">
+                <li class="table-cell"><img src="../img/Beyoncé Knowles-Carterb. September 4, 1981.jpg" alt="Beyoncé Knowles-Carter"><h3>Beyoncé Knowles-Carter</h3><p><li class="table-cell"><p><img src="" style="display: none;"><strong></strong><p><strong>Year Born/Died : </strong>b. September 4, 1981<p><strong>Known for : </strong>as a singer, songwriter, actress, businesswoman, philanthropist, producer, director<p><strong>Movement : </strong>BeyGood, Parkwood Entertainment, Ivy Park, Cécred, SirDavis<p><strong>Awards : </strong>35 Grammy Awards, 2016 Peabody Award, 2002 St. John's Church's Philanthropist Award<p><strong></strong><p><strong></strong><p><strong></strong><p><strong></strong><p><strong></strong><p></p></li><li class="table-cell"><img src="" style="display: none;"><p>Beyoncé Giselle Knowles-Carter (born September 4, 1981) is an American singer, songwriter, actress, and businesswoman. Known for her vocal ability, artistic reinventions, and live performances, she is widely regarded as one of the most culturally significant figures of the 21st century. Credited with shaping popular music, Beyoncé is often deemed one of the greatest entertainers of all time.<p>Beyoncé rose to fame in the late 1990s as the lead singer of Destiny's Child, one of the best-selling girl groups in history. Her debut solo album, Dangerously in Love (2003), became one of the best-selling albums of the 21st century. After Destiny's Child disbanded in 2005, Beyoncé released the funk-imbued B'Day (2006) and starred in the drama film Dreamgirls (2006). Her marriage to rapper Jay-Z and portrayal of Etta James in the biopic Cadillac Records (2008) influenced her pop-oriented double album I Am... Sasha Fierce (2008). Through the 2000s, Beyoncé garnered the US Billboard Hot 100 number-one singles 'Crazy in Love', 'Baby Boy', 'Check on It', 'Irreplaceable', and 'Single Ladies (Put a Ring on It)'.<p>After forming the management company Parkwood Entertainment, Beyoncé embraced traditional R&B and soul on 4 (2011). The electronic-influenced Beyoncé (2013) popularized surprise and visual albums, inspiring the setting of Friday as Global Release Day, while the eclectic Lemonade (2016) sparked sociopolitical discourse and was the best-selling album of 2016. Her ongoing trilogy project—consisting of the queer-inspired dance album Renaissance (2022) and the Americana-rooted country record Cowboy Carter (2024)—has highlighted the overlooked contributions of Black pioneers to American musical and cultural history, spawning the respective US number-one singles 'Break My Soul' and 'Texas Hold 'Em'.<p>Beyoncé is one of the best-selling music artists of all time, with estimated sales of over 200 million records. She is the most-certified female artist by the Recording Industry Association of America and the only woman whose first eight studio albums each debuted atop the US Billboard 200. One of the most-awarded artists in popular music, she is the recipient of a record 35 Grammy Awards, 30 MTV Video Music Awards, a Primetime Emmy Award, and a Peabody Award. Beyoncé is the most-awarded artist of the BET Awards (36), NAACP Image Awards (32), and Soul Train Music Awards (25). The first woman to headline an all-stadium tour, she is the highest-grossing Black live music artist.</li></ul>
+
+            <ul class="responsive-table"><li></li><li></li><li></li><li></li></ul><p><p></div></div><script>
+document.querySelectorAll('.dob').forEach(el => {
+  const dob = new Date(el.dataset.dob);
+  const today = new Date();
+  let age = today.getFullYear() - dob.getFullYear();
+  const m = today.getMonth() - dob.getMonth();
+  if (m < 0 || (m === 0 && today.getDate() < dob.getDate())) {
+    age--;
+  }
+  el.textContent = age;
+});
+</script><!-- Modal Structure -->
+<div id="modal" class="modal">
+  <div class="modal-content">
+    <div class="modal-header">
+      <h5 class="modal-title">Content Viewer</h5>
+      <button class="close-btn" id="closeModal">&times;</button>
+    </div>
+    <div class="modal-body">
+      <iframe id="contentIframe" src="" allowfullscreen allow="encrypted-media"></iframe>
+    </div>
+    <div class="modal-footer">
+      <button class="close-btn" id="closeFooter">Close</button>
+    </div>
+  </div>
+</div>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    const links = document.querySelectorAll('a[href*="wikipedia"], a[href*="youtube"], a[href*="tgmdb"]');
+    const modal = document.getElementById('modal');
+    const iframe = document.getElementById('contentIframe');
+    const closeModalButtons = document.querySelectorAll('#closeModal, #closeFooter');
+
+    // Function to adjust iframe height
+    function adjustIframeHeight() {
+      const modalContent = document.querySelector('.modal-content');
+      const headerHeight = document.querySelector('.modal-header').offsetHeight;
+      const footerHeight = document.querySelector('.modal-footer').offsetHeight;
+      const modalHeight = modalContent.offsetHeight;
+
+      // Set iframe height based on the remaining space
+      const iframeHeight = modalHeight - headerHeight - footerHeight - 40; // 40px for padding
+      iframe.style.height = iframeHeight + 'px';
+    }
+
+    // Open modal and set iframe source on click
+    links.forEach(link => {
+      link.addEventListener('click', function (event) {
+        event.preventDefault();
+        const url = this.href;
+
+        if (url.includes('wikipedia') || url.includes('youtube') || url.includes('tgmdb')) {
+          iframe.src = url;
+        }
+
+        modal.style.display = 'flex'; // Show modal
+        adjustIframeHeight(); // Adjust iframe height on modal open
+      });
+    });
+
+    // Close modal and clear iframe content
+    closeModalButtons.forEach(button => {
+      button.addEventListener('click', function () {
+        modal.style.display = 'none';
+        iframe.src = ''; // Clear the iframe content when the modal is closed
+      });
+    });
+
+    // Close modal when clicking outside modal content
+    modal.addEventListener('click', function (event) {
+      if (event.target === modal) {
+        modal.style.display = 'none';
+        iframe.src = ''; // Clear the iframe content when the modal is closed
+      }
+    });
+
+    // Recalculate iframe height when the window is resized
+    window.addEventListener('resize', adjustIframeHeight);
+  });
+</script><a href="#" id="back-to-top" title="Back to top"><img src="http://www.twidgrid.com/img/uparrow.png" width="60px"></a>
+    <script>window.addEventListener('scroll', function () { let b = document.getElementById('back-to-top'); window.scrollY > 300 ? b.style.display = 'block' : b.style.display = 'none' }); document.getElementById('back-to-top').addEventListener('click', function (e) { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }) });</script>
+    <footer class="foot">
+        <div class="block fo-1">TwidGrid is a small web development studio based in Central Malta.<p><a class="btn-4"
+                    href="../../contact.html">Contact Us</a>&#160<a class="btn-4" href="../../donate.html">Donate</a></p>
+            <p>&copy; <span id="current-year"></span> TwidGrid. Est Malta.</p>
+        </div>
+    </footer>
+    <script>document.getElementById("current-year").textContent = new Date().getFullYear();</script>
+</body>
+
+</html>

@@ -1,0 +1,118 @@
+﻿<!DOCTYPE html><html><head><meta http-equiv="Content-Type" content="text/html; charset=utf-8"><title>Spike Lee | People</title><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1"><link href="https://fonts.googleapis.com/css?family=Squada+One|Source+Code+Pro|Merriweather:300|Abril+Fatface"rel="stylesheet"><script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script><link href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css"><link rel="stylesheet" href="../../inc/standard.css"><link rel="icon" type="image/x-icon" href="../img/favicon.png"></head><body><div class="cont"><div id="head"><div class="block"><button class="hamburger" onclick="toggleMenu()">☰</button>
+
+<div id="nav"></div>
+<script>
+fetch("../../nav.html")
+  .then(res => res.text())
+  .then(data => {
+    document.getElementById("nav").innerHTML = data;
+  });
+</script>
+
+<script>
+function toggleMenu() {
+  document.getElementById("sidebar").classList.toggle("active");
+  document.getElementById("overlay").classList.toggle("active");
+}
+</script><a href="../../index.html" class="not">
+      <img src="../../img/favicon.png" alt="TwidGrid">
+    </a><a href="../../index.html" class="not"><div class="ban">TwidGrid</div></a><a href="../index.html" class="not"><span class="ban">&#160/ People</span></a></div></div><div class="head"><div class="block" style="padding-top:79px;"><h3>Spike Lee</h3><span class="fo-5">Film director spotlighting Black voices and social justice themes</span><p></p><p></p><div><a class="btn-1" href="../index.html">Home</a>&nbsp;<a class="btn-1"  href="javascript:history.back()">Back</a>&nbsp;<a class="btn-1" href="../search.html">Search</a></div></div>
+        </div>
+        <div class="block-978" style="padding-bottom:39px;">
+            <p>
+            <p>
+            <ul class="responsive-table">
+                <li class="table-cell"><img src="../img/Spike Leeb. March 20, 1957.jpg" alt="Spike Lee"><h3>Spike Lee</h3><p><li class="table-cell"><p><img src="" style="display: none;"><strong></strong><p><strong>Year Born/Died : </strong>b. March 20, 1957<p><strong>Known for : </strong>40 Acres and a Mule Filmworks<p><strong>Movement : </strong>Director, producer, writer, actor<p><strong>Awards : </strong> Academy Award, 2 Primetime Emmy Awards, BAFTA Award, 2 Peabody Awards, Honorary BAFTA Award 2002, Honorary César 2003, Academy Honorary Award 2015<p><strong></strong><p><strong></strong><p><strong></strong><p><strong></strong><p><strong></strong><p></p></li><li class="table-cell"><img src="" style="display: none;"><p>Shelton Jackson 'Spike' Lee (born March 20, 1957) is an American filmmaker and actor. Cited by various publications as one of the most important filmmakers of the late 20th century, his work explores issues including race relations, issues within the black community, the role of media in contemporary life, urban crime and poverty. Lee has received numerous accolades including an Academy Award, a British Academy Film Award, and four Emmy Awards, as well as nominations for three Golden Globe Awards and a Grammy Award.<p>Lee studied filmmaking at Morehouse College and New York University Tisch School of the Arts, where he directed the student film Joe's Bed-Stuy Barbershop: We Cut Heads (1983), which won a Student Academy Award. Under his production company, 40 Acres and a Mule Filmworks, he has produced more than 35 films, including his own. Lee made his directorial debut with the comedy She's Gotta Have It (1986) before making his seminal film Do the Right Thing (1989), earning a nomination for the Academy Award for Best Original Screenplay. He has since directed the historical epic Malcolm X (1992), and the crime dramedy BlacKkKlansman (2018), the latter of which earned him the Academy Award for Best Adapted Screenplay.<p>Lee has also written and directed films such as School Daze (1988), Mo' Better Blues (1990), Jungle Fever (1991), Crooklyn (1994), Clockers (1995), Bamboozled (2000), 25th Hour (2002), Inside Man (2006), Chi-Raq (2015), Da 5 Bloods (2020), and Highest 2 Lowest (2025). He has also acted in eleven of his feature films and directed documentary projects including 4 Little Girls (1997), which was nominated for the Academy Award for Best Documentary Feature Film. He directed the HBO series When the Levees Broke (2006), which won two Primetime Emmy Awards, as well as If God Is Willing and da Creek Don't Rise (2010) and the David Byrne concert film American Utopia (2020).<p>Lee's honors include the Honorary BAFTA Award in 2002, an Honorary César in 2003, the Academy Honorary Award in 2015, and the National Medal of Arts in 2023. Five of his films have been selected by the Library of Congress for preservation in the National Film Registry as 'culturally, historically, or aesthetically significant'. He received a Gala Tribute from the Film Society of Lincoln Center, three Peabody Awards, and the Gish Prize. His films have featured breakthrough performances from actors such as Denzel Washington, Laurence Fishburne, Samuel L. Jackson, Giancarlo Esposito, Rosie Perez, Delroy Lindo, John Turturro, and John David Washington.</li></ul>
+
+            <ul class="responsive-table"><li></li><li></li><li></li><li></li></ul><p><p></div></div><script>
+document.querySelectorAll('.dob').forEach(el => {
+  const dob = new Date(el.dataset.dob);
+  const today = new Date();
+  let age = today.getFullYear() - dob.getFullYear();
+  const m = today.getMonth() - dob.getMonth();
+  if (m < 0 || (m === 0 && today.getDate() < dob.getDate())) {
+    age--;
+  }
+  el.textContent = age;
+});
+</script><!-- Modal Structure -->
+<div id="modal" class="modal">
+  <div class="modal-content">
+    <div class="modal-header">
+      <h5 class="modal-title">Content Viewer</h5>
+      <button class="close-btn" id="closeModal">&times;</button>
+    </div>
+    <div class="modal-body">
+      <iframe id="contentIframe" src="" allowfullscreen allow="encrypted-media"></iframe>
+    </div>
+    <div class="modal-footer">
+      <button class="close-btn" id="closeFooter">Close</button>
+    </div>
+  </div>
+</div>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    const links = document.querySelectorAll('a[href*="wikipedia"], a[href*="youtube"], a[href*="tgmdb"]');
+    const modal = document.getElementById('modal');
+    const iframe = document.getElementById('contentIframe');
+    const closeModalButtons = document.querySelectorAll('#closeModal, #closeFooter');
+
+    // Function to adjust iframe height
+    function adjustIframeHeight() {
+      const modalContent = document.querySelector('.modal-content');
+      const headerHeight = document.querySelector('.modal-header').offsetHeight;
+      const footerHeight = document.querySelector('.modal-footer').offsetHeight;
+      const modalHeight = modalContent.offsetHeight;
+
+      // Set iframe height based on the remaining space
+      const iframeHeight = modalHeight - headerHeight - footerHeight - 40; // 40px for padding
+      iframe.style.height = iframeHeight + 'px';
+    }
+
+    // Open modal and set iframe source on click
+    links.forEach(link => {
+      link.addEventListener('click', function (event) {
+        event.preventDefault();
+        const url = this.href;
+
+        if (url.includes('wikipedia') || url.includes('youtube') || url.includes('tgmdb')) {
+          iframe.src = url;
+        }
+
+        modal.style.display = 'flex'; // Show modal
+        adjustIframeHeight(); // Adjust iframe height on modal open
+      });
+    });
+
+    // Close modal and clear iframe content
+    closeModalButtons.forEach(button => {
+      button.addEventListener('click', function () {
+        modal.style.display = 'none';
+        iframe.src = ''; // Clear the iframe content when the modal is closed
+      });
+    });
+
+    // Close modal when clicking outside modal content
+    modal.addEventListener('click', function (event) {
+      if (event.target === modal) {
+        modal.style.display = 'none';
+        iframe.src = ''; // Clear the iframe content when the modal is closed
+      }
+    });
+
+    // Recalculate iframe height when the window is resized
+    window.addEventListener('resize', adjustIframeHeight);
+  });
+</script><a href="#" id="back-to-top" title="Back to top"><img src="http://www.twidgrid.com/img/uparrow.png" width="60px"></a>
+    <script>window.addEventListener('scroll', function () { let b = document.getElementById('back-to-top'); window.scrollY > 300 ? b.style.display = 'block' : b.style.display = 'none' }); document.getElementById('back-to-top').addEventListener('click', function (e) { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }) });</script>
+    <footer class="foot">
+        <div class="block fo-1">TwidGrid is a small web development studio based in Central Malta.<p><a class="btn-4"
+                    href="../../contact.html">Contact Us</a>&#160<a class="btn-4" href="../../donate.html">Donate</a></p>
+            <p>&copy; <span id="current-year"></span> TwidGrid. Est Malta.</p>
+        </div>
+    </footer>
+    <script>document.getElementById("current-year").textContent = new Date().getFullYear();</script>
+</body>
+
+</html>
