@@ -1,0 +1,118 @@
+﻿<!DOCTYPE html><html><head><meta http-equiv="Content-Type" content="text/html; charset=utf-8"><title>George W. Bush | People</title><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1"><link href="https://fonts.googleapis.com/css?family=Squada+One|Source+Code+Pro|Merriweather:300|Abril+Fatface"rel="stylesheet"><script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script><link href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css"><link rel="stylesheet" href="../../inc/standard.css"><link rel="icon" type="image/x-icon" href="../img/favicon.png"></head><body><div class="cont"><div id="head"><div class="block"><button class="hamburger" onclick="toggleMenu()">☰</button>
+
+<div id="nav"></div>
+<script>
+fetch("../../nav.html")
+  .then(res => res.text())
+  .then(data => {
+    document.getElementById("nav").innerHTML = data;
+  });
+</script>
+
+<script>
+function toggleMenu() {
+  document.getElementById("sidebar").classList.toggle("active");
+  document.getElementById("overlay").classList.toggle("active");
+}
+</script><a href="../../index.html" class="not">
+      <img src="../../img/favicon.png" alt="TwidGrid">
+    </a><a href="../../index.html" class="not"><div class="ban">TwidGrid</div></a><a href="../index.html" class="not"><span class="ban">&#160/ People</span></a></div></div><div class="head"><div class="block" style="padding-top:79px;"><h3>George W. Bush</h3><span class="fo-5">43rd President of the United States</span><p></p><p></p><div><a class="btn-1" href="../index.html">Home</a>&nbsp;<a class="btn-1"  href="javascript:history.back()">Back</a>&nbsp;<a class="btn-1" href="../search.html">Search</a></div></div>
+        </div>
+        <div class="block-978" style="padding-bottom:39px;">
+            <p>
+            <p>
+            <ul class="responsive-table">
+                <li class="table-cell"><img src="../img/George W. Bush2000, 2004.jpg" alt="George W. Bush"><h3>George W. Bush</h3><p><li class="table-cell"><p><img src="" style="display: none;"><strong>Nr. </strong>43<p><strong>Year Born/Died : </strong>b. 1946<p><strong>Term : </strong>January 20, 2001 – January 20, 2009<p><strong>Party : </strong>Republican <p><strong>Election : </strong>2000, 2004<p><strong></strong><p><strong></strong><p><strong></strong><p><strong></strong><p><strong></strong><p></p></li><li class="table-cell"><img src="" style="display: none;"><p>George Walker Bush (born July 6, 1946) is an American retired politician and businessman who was the 43rd president of the United States from 2001 to 2009. A member of the Republican Party, he was previously the 46th governor of Texas from 1995 to 2000. He is the eldest son of George H. W. Bush, the 41st president.<p>Born in New Haven, Connecticut, Bush graduated from Yale University in 1968 with a bachelor's degree in history. After service in the Texas Air National Guard, he graduated from Harvard Business School in 1975, before going back to Texas and founding his own oil company. Bush married Laura Welch, an elementary school librarian, in 1977. They had two children: Barbara and Jenna. In 1989, Bush bought out the Major League Baseball team Texas Rangers, becoming its co-owner. He ran for governor of Texas in 1994, winning by a clear margin. As governor, Bush sponsored tort reform legislation, increased funding for education, set higher standards for schools, and reformed the criminal justice system. He also helped make Texas the leading producer of wind-generated electricity in the United States. In the 2000 presidential election, he defeated Democratic incumbent vice president Al Gore while losing the popular vote, following a narrow and contested Electoral College win that involved the Supreme Court decision Bush v. Gore.<p>In his first term, Bush signed a major tax-cut program and an education-reform bill, the No Child Left Behind Act. He pushed for socially conservative efforts such as the Partial-Birth Abortion Ban Act, restrictions on same-sex marriage, and faith-based initiatives. He also initiated the President's Emergency Plan for AIDS Relief, in 2003, to address the global AIDS epidemic. The September 11 attacks during 2001 decisively reshaped his administration, resulting in the start of the war on terror and the creation of the Department of Homeland Security. Bush ordered the invasion of Afghanistan in an effort to overthrow the Taliban, destroy al-Qaeda, and capture Osama bin Laden. He signed the Patriot Act, expanding surveillance powers for suspected terrorists. He also ordered the 2003 invasion of Iraq to overthrow Saddam Hussein's regime, citing claims that it possessed weapons of mass destruction and had ties with al-Qaeda. Bush later signed the Medicare Modernization Act, which created Medicare Part D. Bush was re-elected in 2004, winning the popular vote against Democratic nominee John Kerry.<p>During his second term, Bush negotiated various free trade agreements, appointed John Roberts and Samuel Alito to the Supreme Court, and sought major changes to Social Security and immigration laws, both of which ultimately failed in Congress. He was widely criticized for his administration's handling of Hurricane Katrina and revelations of torture against detainees at Abu Ghraib prison in Iraq. Amid his unpopularity, the Democrats regained control of Congress in the 2006 elections. In January 2007, Bush launched a surge of troops in Iraq. As his presidency came to a close, the country experienced a financial crisis, resulting in the Great Recession, prompting his administration and Congress to push through emergency economic measures aimed at stabilizing the financial system, including the Troubled Asset Relief Program.<p>After his second term, Bush returned to Texas, where he has maintained a low public profile. At various points in his presidency, he was both among the most popular and among the least popular presidents in U.S. history. He received the highest recorded approval ratings in the wake of the September 11 attacks, and one of the lowest ratings during the 2008 financial crisis. Bush left office as one of the most unpopular U.S. presidents; however, public opinion of him has improved in his post-presidency. Scholars and historians generally rank Bush as a below-average president.</li></ul>
+
+            <ul class="responsive-table"><li></li><li></li><li></li><li></li></ul><p><p></div></div><script>
+document.querySelectorAll('.dob').forEach(el => {
+  const dob = new Date(el.dataset.dob);
+  const today = new Date();
+  let age = today.getFullYear() - dob.getFullYear();
+  const m = today.getMonth() - dob.getMonth();
+  if (m < 0 || (m === 0 && today.getDate() < dob.getDate())) {
+    age--;
+  }
+  el.textContent = age;
+});
+</script><!-- Modal Structure -->
+<div id="modal" class="modal">
+  <div class="modal-content">
+    <div class="modal-header">
+      <h5 class="modal-title">Content Viewer</h5>
+      <button class="close-btn" id="closeModal">&times;</button>
+    </div>
+    <div class="modal-body">
+      <iframe id="contentIframe" src="" allowfullscreen allow="encrypted-media"></iframe>
+    </div>
+    <div class="modal-footer">
+      <button class="close-btn" id="closeFooter">Close</button>
+    </div>
+  </div>
+</div>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    const links = document.querySelectorAll('a[href*="wikipedia"], a[href*="youtube"], a[href*="tgmdb"]');
+    const modal = document.getElementById('modal');
+    const iframe = document.getElementById('contentIframe');
+    const closeModalButtons = document.querySelectorAll('#closeModal, #closeFooter');
+
+    // Function to adjust iframe height
+    function adjustIframeHeight() {
+      const modalContent = document.querySelector('.modal-content');
+      const headerHeight = document.querySelector('.modal-header').offsetHeight;
+      const footerHeight = document.querySelector('.modal-footer').offsetHeight;
+      const modalHeight = modalContent.offsetHeight;
+
+      // Set iframe height based on the remaining space
+      const iframeHeight = modalHeight - headerHeight - footerHeight - 40; // 40px for padding
+      iframe.style.height = iframeHeight + 'px';
+    }
+
+    // Open modal and set iframe source on click
+    links.forEach(link => {
+      link.addEventListener('click', function (event) {
+        event.preventDefault();
+        const url = this.href;
+
+        if (url.includes('wikipedia') || url.includes('youtube') || url.includes('tgmdb')) {
+          iframe.src = url;
+        }
+
+        modal.style.display = 'flex'; // Show modal
+        adjustIframeHeight(); // Adjust iframe height on modal open
+      });
+    });
+
+    // Close modal and clear iframe content
+    closeModalButtons.forEach(button => {
+      button.addEventListener('click', function () {
+        modal.style.display = 'none';
+        iframe.src = ''; // Clear the iframe content when the modal is closed
+      });
+    });
+
+    // Close modal when clicking outside modal content
+    modal.addEventListener('click', function (event) {
+      if (event.target === modal) {
+        modal.style.display = 'none';
+        iframe.src = ''; // Clear the iframe content when the modal is closed
+      }
+    });
+
+    // Recalculate iframe height when the window is resized
+    window.addEventListener('resize', adjustIframeHeight);
+  });
+</script><a href="#" id="back-to-top" title="Back to top"><img src="http://www.twidgrid.com/img/uparrow.png" width="60px"></a>
+    <script>window.addEventListener('scroll', function () { let b = document.getElementById('back-to-top'); window.scrollY > 300 ? b.style.display = 'block' : b.style.display = 'none' }); document.getElementById('back-to-top').addEventListener('click', function (e) { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }) });</script>
+    <footer class="foot">
+        <div class="block fo-1">TwidGrid is a small web development studio based in Central Malta.<p><a class="btn-4"
+                    href="../../contact.html">Contact Us</a>&#160<a class="btn-4" href="../../donate.html">Donate</a></p>
+            <p>&copy; <span id="current-year"></span> TwidGrid. Est Malta.</p>
+        </div>
+    </footer>
+    <script>document.getElementById("current-year").textContent = new Date().getFullYear();</script>
+</body>
+
+</html>

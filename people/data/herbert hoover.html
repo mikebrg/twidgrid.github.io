@@ -1,0 +1,118 @@
+﻿<!DOCTYPE html><html><head><meta http-equiv="Content-Type" content="text/html; charset=utf-8"><title>Herbert Hoover | People</title><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1"><link href="https://fonts.googleapis.com/css?family=Squada+One|Source+Code+Pro|Merriweather:300|Abril+Fatface"rel="stylesheet"><script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script><link href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css"><link rel="stylesheet" href="../../inc/standard.css"><link rel="icon" type="image/x-icon" href="../img/favicon.png"></head><body><div class="cont"><div id="head"><div class="block"><button class="hamburger" onclick="toggleMenu()">☰</button>
+
+<div id="nav"></div>
+<script>
+fetch("../../nav.html")
+  .then(res => res.text())
+  .then(data => {
+    document.getElementById("nav").innerHTML = data;
+  });
+</script>
+
+<script>
+function toggleMenu() {
+  document.getElementById("sidebar").classList.toggle("active");
+  document.getElementById("overlay").classList.toggle("active");
+}
+</script><a href="../../index.html" class="not">
+      <img src="../../img/favicon.png" alt="TwidGrid">
+    </a><a href="../../index.html" class="not"><div class="ban">TwidGrid</div></a><a href="../index.html" class="not"><span class="ban">&#160/ People</span></a></div></div><div class="head"><div class="block" style="padding-top:79px;"><h3>Herbert Hoover</h3><span class="fo-5">31st President of the United States</span><p></p><p></p><div><a class="btn-1" href="../index.html">Home</a>&nbsp;<a class="btn-1"  href="javascript:history.back()">Back</a>&nbsp;<a class="btn-1" href="../search.html">Search</a></div></div>
+        </div>
+        <div class="block-978" style="padding-bottom:39px;">
+            <p>
+            <p>
+            <ul class="responsive-table">
+                <li class="table-cell"><img src="../img/Herbert Hoover1928 .jpg" alt="Herbert Hoover"><h3>Herbert Hoover</h3><p><li class="table-cell"><p><img src="" style="display: none;"><strong>Nr. </strong>31<p><strong>Year Born/Died : </strong>1874–1964<p><strong>Term : </strong>March 4, 1929 – March 4, 1933<p><strong>Party : </strong>Republican <p><strong>Election : </strong>1928 <p><strong></strong><p><strong></strong><p><strong></strong><p><strong></strong><p><strong></strong><p></p></li><li class="table-cell"><img src="" style="display: none;"><p>Herbert Clark Hoover (August 10, 1874 – October 20, 1964) was the 31st president of the United States from 1929 to 1933. A member of the Republican Party, his presidency was dominated by the Great Depression, and his ineffectual response to the growing economic crisis made him widely unpopular. He lost reelection to Democratic nominee Franklin D. Roosevelt in 1932.<p>In 1895, Hoover became one of the first graduates of the new Stanford University. He took a position with a London-based mining company working in Australia and China. Hoover rapidly became a wealthy mining engineer and businessman. In 1914, during World War I, he organized and headed the Commission for Relief in Belgium, an international organization that provided food to occupied Belgium. When the U.S. entered the war in 1917, President Woodrow Wilson appointed Hoover to lead the United States Food Administration. He became famous as his country's "food dictator". After the war, Hoover led the American Relief Administration, which fed starving millions in Central and Eastern Europe, especially Russia. His wartime service made him a favorite of many progressives, and he unsuccessfully sought the Republican nomination in the 1920 United States presidential election.<p>Hoover served as Secretary of Commerce under presidents Warren G. Harding and Calvin Coolidge. Hoover was an unusually active and visible Cabinet member, becoming known as "Secretary of Commerce and Under-Secretary of all other departments." He was influential in the development of air travel and radio. Hoover led the federal response to the Great Mississippi Flood of 1927. He won the Republican nomination in the 1928 presidential election and defeated Democratic candidate Al Smith in a landslide. In 1929, Hoover assumed the presidency. However, during his first year in office, the stock market crashed, signaling the onset of the Great Depression. His response, including the Mexican Repatriation and the Smoot–Hawley Tariff Act, was widely seen as timid and inadequate. As the Depression deepened year after year and Hoovervilles formed around the country, he lost in a landslide to Democratic nominee Franklin D. Roosevelt in the 1932 presidential election.<p>Hoover's retirement lasted more than 31 years, one of the longest presidential retirements. He authored numerous works and became increasingly conservative, strongly criticizing Roosevelt's foreign policy and the New Deal. In the 1940s and 1950s, public opinion of Hoover improved, largely due to his service in various assignments for presidents Harry S. Truman and Dwight D. Eisenhower, including chairing the influential Hoover Commission for the reorganization of the federal bureaucracy.<p>Assessments of his presidency by historians and political scientists generally rank him as amongst the lower tier of American presidents due to his inability to stabilize the economy, despite his effectiveness as a humanitarian and administrator.</li></ul>
+
+            <ul class="responsive-table"><li></li><li></li><li></li><li></li></ul><p><p></div></div><script>
+document.querySelectorAll('.dob').forEach(el => {
+  const dob = new Date(el.dataset.dob);
+  const today = new Date();
+  let age = today.getFullYear() - dob.getFullYear();
+  const m = today.getMonth() - dob.getMonth();
+  if (m < 0 || (m === 0 && today.getDate() < dob.getDate())) {
+    age--;
+  }
+  el.textContent = age;
+});
+</script><!-- Modal Structure -->
+<div id="modal" class="modal">
+  <div class="modal-content">
+    <div class="modal-header">
+      <h5 class="modal-title">Content Viewer</h5>
+      <button class="close-btn" id="closeModal">&times;</button>
+    </div>
+    <div class="modal-body">
+      <iframe id="contentIframe" src="" allowfullscreen allow="encrypted-media"></iframe>
+    </div>
+    <div class="modal-footer">
+      <button class="close-btn" id="closeFooter">Close</button>
+    </div>
+  </div>
+</div>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    const links = document.querySelectorAll('a[href*="wikipedia"], a[href*="youtube"], a[href*="tgmdb"]');
+    const modal = document.getElementById('modal');
+    const iframe = document.getElementById('contentIframe');
+    const closeModalButtons = document.querySelectorAll('#closeModal, #closeFooter');
+
+    // Function to adjust iframe height
+    function adjustIframeHeight() {
+      const modalContent = document.querySelector('.modal-content');
+      const headerHeight = document.querySelector('.modal-header').offsetHeight;
+      const footerHeight = document.querySelector('.modal-footer').offsetHeight;
+      const modalHeight = modalContent.offsetHeight;
+
+      // Set iframe height based on the remaining space
+      const iframeHeight = modalHeight - headerHeight - footerHeight - 40; // 40px for padding
+      iframe.style.height = iframeHeight + 'px';
+    }
+
+    // Open modal and set iframe source on click
+    links.forEach(link => {
+      link.addEventListener('click', function (event) {
+        event.preventDefault();
+        const url = this.href;
+
+        if (url.includes('wikipedia') || url.includes('youtube') || url.includes('tgmdb')) {
+          iframe.src = url;
+        }
+
+        modal.style.display = 'flex'; // Show modal
+        adjustIframeHeight(); // Adjust iframe height on modal open
+      });
+    });
+
+    // Close modal and clear iframe content
+    closeModalButtons.forEach(button => {
+      button.addEventListener('click', function () {
+        modal.style.display = 'none';
+        iframe.src = ''; // Clear the iframe content when the modal is closed
+      });
+    });
+
+    // Close modal when clicking outside modal content
+    modal.addEventListener('click', function (event) {
+      if (event.target === modal) {
+        modal.style.display = 'none';
+        iframe.src = ''; // Clear the iframe content when the modal is closed
+      }
+    });
+
+    // Recalculate iframe height when the window is resized
+    window.addEventListener('resize', adjustIframeHeight);
+  });
+</script><a href="#" id="back-to-top" title="Back to top"><img src="http://www.twidgrid.com/img/uparrow.png" width="60px"></a>
+    <script>window.addEventListener('scroll', function () { let b = document.getElementById('back-to-top'); window.scrollY > 300 ? b.style.display = 'block' : b.style.display = 'none' }); document.getElementById('back-to-top').addEventListener('click', function (e) { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }) });</script>
+    <footer class="foot">
+        <div class="block fo-1">TwidGrid is a small web development studio based in Central Malta.<p><a class="btn-4"
+                    href="../../contact.html">Contact Us</a>&#160<a class="btn-4" href="../../donate.html">Donate</a></p>
+            <p>&copy; <span id="current-year"></span> TwidGrid. Est Malta.</p>
+        </div>
+    </footer>
+    <script>document.getElementById("current-year").textContent = new Date().getFullYear();</script>
+</body>
+
+</html>
