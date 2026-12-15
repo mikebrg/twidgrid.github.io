@@ -1,6 +1,27 @@
 
 var tipuesearch = {"pages": [
 
+{"title": "	Vogue	", "text": "	Vogue is a song by Don Toliver Featuring Tame Impala & FKA Twigs released in 2026	", "img": "img/	NitrousDonToliver2026.png	", "tags": "		", "note": "		", "url": "	2026.html#:~:text=Vogue	"},
+{"title": "	MSG	", "text": "	MSG is a song by Don Toliver Featuring SZA released in 2026	", "img": "img/	NitrousDonToliver2026.png	", "tags": "		", "note": "		", "url": "	2026.html#:~:text=MSG	"},
+{"title": "	Centerstage	", "text": "	Centerstage is a song by Don Toliver Featuring Roy Blair released in 2026	", "img": "img/	NitrousDonToliver2026.png	", "tags": "		", "note": "		", "url": "	2026.html#:~:text=Centerstage	"},
+{"title": "	$100,000,000	", "text": "	$100,000,000 is a song by Don Toliver released in 2026	", "img": "img/	NitrousDonToliver2026.png	", "tags": "		", "note": "		", "url": "	2026.html#:~:text=$100,000,000	"},
+{"title": "	2 Much $	", "text": "	2 Much $ is a song by Don Toliver Featuring The-Dream released in 2026	", "img": "img/	NitrousDonToliver2026.png	", "tags": "		", "note": "		", "url": "	2026.html#:~:text=2 Much $	"},
+{"title": "	Donchella	", "text": "	Donchella is a song by Don Toliver released in 2026	", "img": "img/	NitrousDonToliver2026.png	", "tags": "		", "note": "		", "url": "	2026.html#:~:text=Donchella	"},
+{"title": "	New Life	", "text": "	New Life is a song by Don Toliver Featuring Ye released in 2026	", "img": "img/	NitrousDonToliver2026.png	", "tags": "		", "note": "		", "url": "	2026.html#:~:text=New Life	"},
+{"title": "	Creme Brulee	", "text": "	Creme Brulee is a song by Don Toliver Featuring YoungBoy Never Broke Again released in 2026	", "img": "img/	NitrousDonToliver2026.png	", "tags": "		", "note": "		", "url": "	2026.html#:~:text=Creme Brulee	"},
+{"title": "	Are You In Love?	", "text": "	Are You In Love? is a song by Don Toliver released in 2026	", "img": "img/	NitrousDonToliver2026.png	", "tags": "		", "note": "		", "url": "	2026.html#:~:text=Are You In Love?	"},
+{"title": "	Surreal	", "text": "	Surreal is a song by Don Toliver Featuring SAILORR released in 2026	", "img": "img/	NitrousDonToliver2026.png	", "tags": "		", "note": "		", "url": "	2026.html#:~:text=Surreal	"},
+{"title": "	War Hero	", "text": "	War Hero is a song by Don Toliver released in 2026	", "img": "img/	NitrousDonToliver2026.png	", "tags": "		", "note": "		", "url": "	2026.html#:~:text=War Hero	"},
+{"title": "	Company, Pt. 4	", "text": "	Company, Pt. 4 is a song by Don Toliver Featuring Usher released in 2026	", "img": "img/	NitrousDonToliver2026.png	", "tags": "		", "note": "		", "url": "	2026.html#:~:text=Company, Pt. 4	"},
+{"title": "	Headache	", "text": "	Headache is a song by Don Toliver released in 2026	", "img": "img/	NitrousDonToliver2026.png	", "tags": "		", "note": "		", "url": "	2026.html#:~:text=Headache	"},
+{"title": "	Leave This Moment	", "text": "	Leave This Moment is a song by Don Toliver Featuring Malcolm Todd released in 2026	", "img": "img/	NitrousDonToliver2026.png	", "tags": "		", "note": "		", "url": "	2026.html#:~:text=Leave This Moment	"},
+{"title": "	Let's Get Back	", "text": "	Let's Get Back is a song by Don Toliver released in 2026	", "img": "img/	NitrousDonToliver2026.png	", "tags": "		", "note": "		", "url": "	2026.html#:~:text=Let's Get Back	"},
+{"title": "	I Want You	", "text": "	I Want You is a song by ENHYPEN released in 2026	", "img": "img/	I Want YouENHYPEN2026.png	", "tags": "		", "note": "		", "url": "	2026.html#:~:text=I Want You	"},
+{"title": "	Nitrous	", "text": "	Nitrous is an album by Don Toliver released in 2026	", "img": "img/	NitrousDonToliver2026.png	", "tags": "		", "note": "		", "url": "	albums2026.html#:~:text=Nitrous	"},
+{"title": "	THE JESUS GENERATION	", "text": "	THE JESUS GENERATION is an album by Forrest Frank released in 2026	", "img": "img/	THEJESUSGENERATIONForrestFrank2026.png	", "tags": "		", "note": "		", "url": "	albums2026.html#:~:text=THE JESUS GENERATION	"},
+{"title": "	Pisteando Con La Regida, Vol. 4	", "text": "	Pisteando Con La Regida, Vol. 4 is an album by Fuerza Regida released in 2026	", "img": "img/	PisteandoConLaRegida,Vol.4FuerzaRegida2026.png	", "tags": "		", "note": "		", "url": "	albums2026.html#:~:text=Pisteando Con La Regida, Vol. 4	"},
+{"title": "	The Last Show: One More For The Road, The Final (Live From Nashville)	", "text": "	The Last Show: One More For The Road, The Final (Live From Nashville) is an album by Alan Jackson released in 2026	", "img": "img/	TheLastShowOneMoreForTheRoad,TheFinal(LiveFromNashville)AlanJackson2026.png	", "tags": "		", "note": "		", "url": "	albums2026.html#:~:text=The Last Show: One More For The Road, The Final (Live From Nashville)	"},
+     
 {"title": "	Out Of My Mind	", "text": "	Out Of My Mind is a song by Kanye West released in 2026	", "img": "img/	Out Of My MindKanye West2026.png	", "tags": "		", "note": "		", "url": "	2026.html#:~:text=Out Of My Mind	"},
 {"title": "	Run Away With Me	", "text": "	Run Away With Me is a song by Carly Rae Jepsen released in 2015	", "img": "img/	Run Away With MeCarly Rae Jepsen2015.png	", "tags": "		", "note": "		", "url": "	2015.html#:~:text=Run Away With Me	"},
 {"title": "	Step Into Christmas	", "text": "	Step Into Christmas is a song by Elton John & CMAT released in 2026	", "img": "img/	Step Into ChristmasElton John & CMAT2026.png	", "tags": "		", "note": "		", "url": "	2026.html#:~:text=Step Into Christmas	"},
