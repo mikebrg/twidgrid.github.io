@@ -1,0 +1,118 @@
+﻿<!DOCTYPE html><html><head><meta http-equiv="Content-Type" content="text/html; charset=utf-8"><title> The first edition of the Encyclopædia Britannica is published.  | Today in History</title><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1"><link href="https://fonts.googleapis.com/css?family=Squada+One|Source+Code+Pro|Merriweather:300|Abril+Fatface"rel="stylesheet"><script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script><link href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css"><link rel="stylesheet" href="../../inc/standard.css"><link rel="icon" type="image/x-icon" href="../img/favicon.png">houghton-typ-705.71.363-encyclopaedia-britannica-1771-title-page-800x974.jpeg</head><body><div class="cont"><div id="head"><div class="block"><button class="hamburger" onclick="toggleMenu()">☰</button>
+
+<div id="nav"></div>
+<script>
+fetch("../../nav.html")
+  .then(res => res.text())
+  .then(data => {
+    document.getElementById("nav").innerHTML = data;
+  });
+</script>
+
+<script>
+function toggleMenu() {
+  document.getElementById("sidebar").classList.toggle("active");
+  document.getElementById("overlay").classList.toggle("active");
+}
+</script><a href="../../index.html" class="not">
+      <img src="../../img/favicon.png" loading="lazy" alt="TwidGrid">
+    </a><a href="../../index.html" class="not"><div class="ban">TwidGrid</div></a><a href="../index.html" class="not"><span class="ban">&#160/ Today in History</span></a></div></div><div class="head"><div class="block" style="padding-top:79px;"><h3> The first edition of the Encyclopædia Britannica is published. </h3><span class="fo-5">December 10,  1768 AD </span><p></p><p></p><div><a class="btn-1" href="../index.html">Home</a>&nbsp;<a class="btn-1"  href="javascript:history.back()">Back</a></div></div>
+        </div>
+        <div class="block-978" style="padding-bottom:39px;">
+            <p>
+            <p>
+            <ul class="responsive-table">
+                <li class="table-cell"><img src="../img/houghton-typ-705.71.363-encyclopaedia-britannica-1771-title-page-800x974.jpeg" alt=" The first edition of the Encyclopædia Britannica is published. "><li class="table-cell"><img src="" style="display: none;"><h3> The first edition of the Encyclopædia Britannica is published. </h3><p><strong>December 10,  1768 AD <p> Edinburgh, Scotland <p></strong>The Encyclopædia Britannica (Latin for 'British Encyclopædia') is a general-knowledge English-language encyclopaedia. It has been published since 1768 and, after several ownership changes, is currently owned by Encyclopædia Britannica, Inc. The 15th edition, published in 1974, spans 32 volumes and 32,640 pages and was the last printed edition. Since 2016, it has been published online at Britannica.com.<p>Printed for 245 years, the Britannica was the longest-running in-print encyclopaedia in the English language. It was first published between 1768 and 1771 in Edinburgh, Scotland, in weekly instalments that came together to form three volumes. At first, the encyclopaedia grew quickly in size from edition to edition. The second edition expanded to 10 volumes, and by its fourth edition (1801–1810), it had expanded to 20 volumes. Since the beginning of the twentieth century, its size, measured as total word count, has remained roughly steady at about 40 million words.<p>The Britannica has had many notable contributors. The 9th (1875–1889) and 11th editions (1911) are considered landmark encyclopaedias for scholarship and literary style. Following its acquisition in 1901 by an American firm and starting with the 11th edition, the encyclopaedia shortened and simplified articles to broaden its appeal to the North American market. Though published in the United States since 1901, the Britannica has mostly maintained British English spellings.<p>In 1932, the Britannica adopted a policy of "continuous revision," in which the encyclopaedia is continually revised and reprinted, with every article updated on a schedule. The publishers of Compton's Pictured Encyclopedia had already pioneered such a policy.<p>The 15th edition (1974–2010) has a three-part structure: a 12-volume Micropædia of short articles (generally fewer than 750 words), a 17-volume Macropædia of long articles (two to 310 pages), and a single Propædia volume to give a hierarchical outline of knowledge. The Micropædia was meant for quick fact-checking and as a guide to the Macropædia; readers are advised to study the Propædia outline to understand a subject's context and to find more detailed articles.<p>In the 21st century, Britannica faced competition: initially from the digital and multimedia encyclopaedia Microsoft Encarta, and later from the online mass-collaboration encyclopaedia Wikipedia. While it continued to score well in assessments of overall quality, compared to its competitors, it could not (as an expert-authored compilation of a limited number of articles on important subjects only) match their breadth of coverage and continuous updating.<p>In March 2012, it announced it would no longer publish printed editions and would focus instead on the online version.</li></ul>
+
+            <ul class="responsive-table"><li></li><li></li><li></li><li></li></ul><p><p></div></div><script>
+document.querySelectorAll('.dob').forEach(el => {
+  const dob = new Date(el.dataset.dob);
+  const today = new Date();
+  let age = today.getFullYear() - dob.getFullYear();
+  const m = today.getMonth() - dob.getMonth();
+  if (m < 0 || (m === 0 && today.getDate() < dob.getDate())) {
+    age--;
+  }
+  el.textContent = age;
+});
+</script><!-- Modal Structure -->
+<div id="modal" class="modal">
+  <div class="modal-content">
+    <div class="modal-header">
+      <h5 class="modal-title">Content Viewer</h5>
+      <button class="close-btn" id="closeModal">&times;</button>
+    </div>
+    <div class="modal-body">
+      <iframe id="contentIframe" src="" allowfullscreen allow="encrypted-media"></iframe>
+    </div>
+    <div class="modal-footer">
+      <button class="close-btn" id="closeFooter">Close</button>
+    </div>
+  </div>
+</div>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    const links = document.querySelectorAll('a[href*="wikipedia"], a[href*="youtube"], a[href*="tgmdb"]');
+    const modal = document.getElementById('modal');
+    const iframe = document.getElementById('contentIframe');
+    const closeModalButtons = document.querySelectorAll('#closeModal, #closeFooter');
+
+    // Function to adjust iframe height
+    function adjustIframeHeight() {
+      const modalContent = document.querySelector('.modal-content');
+      const headerHeight = document.querySelector('.modal-header').offsetHeight;
+      const footerHeight = document.querySelector('.modal-footer').offsetHeight;
+      const modalHeight = modalContent.offsetHeight;
+
+      // Set iframe height based on the remaining space
+      const iframeHeight = modalHeight - headerHeight - footerHeight - 40; // 40px for padding
+      iframe.style.height = iframeHeight + 'px';
+    }
+
+    // Open modal and set iframe source on click
+    links.forEach(link => {
+      link.addEventListener('click', function (event) {
+        event.preventDefault();
+        const url = this.href;
+
+        if (url.includes('wikipedia') || url.includes('youtube') || url.includes('tgmdb')) {
+          iframe.src = url;
+        }
+
+        modal.style.display = 'flex'; // Show modal
+        adjustIframeHeight(); // Adjust iframe height on modal open
+      });
+    });
+
+    // Close modal and clear iframe content
+    closeModalButtons.forEach(button => {
+      button.addEventListener('click', function () {
+        modal.style.display = 'none';
+        iframe.src = ''; // Clear the iframe content when the modal is closed
+      });
+    });
+
+    // Close modal when clicking outside modal content
+    modal.addEventListener('click', function (event) {
+      if (event.target === modal) {
+        modal.style.display = 'none';
+        iframe.src = ''; // Clear the iframe content when the modal is closed
+      }
+    });
+
+    // Recalculate iframe height when the window is resized
+    window.addEventListener('resize', adjustIframeHeight);
+  });
+</script><a href="#" id="back-to-top" title="Back to top"><img src="http://www.twidgrid.com/img/uparrow.png" width="60px"></a>
+    <script>window.addEventListener('scroll', function () { let b = document.getElementById('back-to-top'); window.scrollY > 300 ? b.style.display = 'block' : b.style.display = 'none' }); document.getElementById('back-to-top').addEventListener('click', function (e) { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }) });</script>
+    <footer class="foot">
+        <div class="block fo-1">TwidGrid is a small web development studio based in Central Malta.<p><a class="btn-4"
+                    href="../../contact.html">Contact Us</a>&#160<a class="btn-4" href="../../donate.html">Donate</a></p>
+            <p>&copy; <span id="current-year"></span> TwidGrid. Est Malta.</p>
+        </div>
+    </footer>
+    <script>document.getElementById("current-year").textContent = new Date().getFullYear();</script>
+</body>
+
+</html>

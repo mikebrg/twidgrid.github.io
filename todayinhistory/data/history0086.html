@@ -1,0 +1,118 @@
+﻿<!DOCTYPE html><html><head><meta http-equiv="Content-Type" content="text/html; charset=utf-8"><title> The United States annexes the Republic of Texas and admits it as the 28th state.  | Today in History</title><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1"><link href="https://fonts.googleapis.com/css?family=Squada+One|Source+Code+Pro|Merriweather:300|Abril+Fatface"rel="stylesheet"><script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script><link href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css"><link rel="stylesheet" href="../../inc/standard.css"><link rel="icon" type="image/x-icon" href="../img/favicon.png">texas-annexation-600x441.jpg</head><body><div class="cont"><div id="head"><div class="block"><button class="hamburger" onclick="toggleMenu()">☰</button>
+
+<div id="nav"></div>
+<script>
+fetch("../../nav.html")
+  .then(res => res.text())
+  .then(data => {
+    document.getElementById("nav").innerHTML = data;
+  });
+</script>
+
+<script>
+function toggleMenu() {
+  document.getElementById("sidebar").classList.toggle("active");
+  document.getElementById("overlay").classList.toggle("active");
+}
+</script><a href="../../index.html" class="not">
+      <img src="../../img/favicon.png" loading="lazy" alt="TwidGrid">
+    </a><a href="../../index.html" class="not"><div class="ban">TwidGrid</div></a><a href="../index.html" class="not"><span class="ban">&#160/ Today in History</span></a></div></div><div class="head"><div class="block" style="padding-top:79px;"><h3> The United States annexes the Republic of Texas and admits it as the 28th state. </h3><span class="fo-5">December 29,  1845 AD </span><p></p><p></p><div><a class="btn-1" href="../index.html">Home</a>&nbsp;<a class="btn-1"  href="javascript:history.back()">Back</a></div></div>
+        </div>
+        <div class="block-978" style="padding-bottom:39px;">
+            <p>
+            <p>
+            <ul class="responsive-table">
+                <li class="table-cell"><img src="../img/texas-annexation-600x441.jpg" alt=" The United States annexes the Republic of Texas and admits it as the 28th state. "><li class="table-cell"><img src="" style="display: none;"><h3> The United States annexes the Republic of Texas and admits it as the 28th state. </h3><p><strong>December 29,  1845 AD <p> United States <p></strong>Senate and House legislators who had favored Benton's renegotiated version of the Texas annexation bill had been assured that President Tyler would sign the joint house measure, but leave its implementation to the incoming Polk administration. But, during his last full day in office, President Tyler, with the urging of his secretary of state Calhoun, decided to act decisively to improve the odds for the immediate annexation of Texas. On March 3, 1845, with his cabinet's assent, he dispatched an offer of annexation to the Republic of Texas by courier, exclusively under the terms of the Brown–Foster option of the joint house measure. Secretary Calhoun apprised President-elect Polk of the action, who demurred without comment. Tyler justified his preemptive move on the grounds that Polk was likely to come under pressure to abandon immediate annexation and reopen negotiations under the Benton alternative.<p>When President Polk took office on March 4, he was in a position to recall Tyler's dispatch to Texas and reverse his decision. On March 10, after conferring with his cabinet, Polk upheld Tyler's action and allowed the courier to proceed to Texas with the offer of immediate annexation. The only modification was to exhort Texans to accept the annexation terms unconditionally. Polk's decision was based on his concern that a protracted negotiation by US commissioners would expose annexation efforts to foreign intrigue and interference. While Polk kept his annexation endeavors confidential, Senators passed a resolution requesting formal disclosure of the administration's Texas policy. Polk stalled, and when the Senate special session had adjourned on March 20, 1845, no names for US commissioners to Texas had been submitted by him. Polk denied charges from Senator Benton that he had misled Benton on his intention to support the new negotiations option, declaring "if any such pledges were made, it was in a total misconception of what I said or meant."<p>On May 5, 1845, Texas president Jones called for a convention on July 4, 1845, to consider the annexation and a constitution. On June 23, the Texan Congress accepted the US Congress's joint resolution of March 1, 1845, annexing Texas to the United States, and consented to the convention. On July 4, the Texas convention debated the annexation offer and almost unanimously passed an ordinance assenting to it. The convention remained in session through August 28, and adopted the Constitution of Texas on August 27, 1845. The citizens of Texas approved the annexation ordinance and new constitution on October 13, 1845.<p>President Polk signed the legislation making the former Republic of Texas a state of the Union on December 29, 1845 (Joint Resolution for the admission of the state of Texas into the Union, J.Res. 1, enacted December 29, 1845, 9 Stat. 108). Texas relinquished its sovereignty to the United States at the inauguration of Governor James Henderson on February 19, 1846.</li></ul>
+
+            <ul class="responsive-table"><li></li><li></li><li></li><li></li></ul><p><p></div></div><script>
+document.querySelectorAll('.dob').forEach(el => {
+  const dob = new Date(el.dataset.dob);
+  const today = new Date();
+  let age = today.getFullYear() - dob.getFullYear();
+  const m = today.getMonth() - dob.getMonth();
+  if (m < 0 || (m === 0 && today.getDate() < dob.getDate())) {
+    age--;
+  }
+  el.textContent = age;
+});
+</script><!-- Modal Structure -->
+<div id="modal" class="modal">
+  <div class="modal-content">
+    <div class="modal-header">
+      <h5 class="modal-title">Content Viewer</h5>
+      <button class="close-btn" id="closeModal">&times;</button>
+    </div>
+    <div class="modal-body">
+      <iframe id="contentIframe" src="" allowfullscreen allow="encrypted-media"></iframe>
+    </div>
+    <div class="modal-footer">
+      <button class="close-btn" id="closeFooter">Close</button>
+    </div>
+  </div>
+</div>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    const links = document.querySelectorAll('a[href*="wikipedia"], a[href*="youtube"], a[href*="tgmdb"]');
+    const modal = document.getElementById('modal');
+    const iframe = document.getElementById('contentIframe');
+    const closeModalButtons = document.querySelectorAll('#closeModal, #closeFooter');
+
+    // Function to adjust iframe height
+    function adjustIframeHeight() {
+      const modalContent = document.querySelector('.modal-content');
+      const headerHeight = document.querySelector('.modal-header').offsetHeight;
+      const footerHeight = document.querySelector('.modal-footer').offsetHeight;
+      const modalHeight = modalContent.offsetHeight;
+
+      // Set iframe height based on the remaining space
+      const iframeHeight = modalHeight - headerHeight - footerHeight - 40; // 40px for padding
+      iframe.style.height = iframeHeight + 'px';
+    }
+
+    // Open modal and set iframe source on click
+    links.forEach(link => {
+      link.addEventListener('click', function (event) {
+        event.preventDefault();
+        const url = this.href;
+
+        if (url.includes('wikipedia') || url.includes('youtube') || url.includes('tgmdb')) {
+          iframe.src = url;
+        }
+
+        modal.style.display = 'flex'; // Show modal
+        adjustIframeHeight(); // Adjust iframe height on modal open
+      });
+    });
+
+    // Close modal and clear iframe content
+    closeModalButtons.forEach(button => {
+      button.addEventListener('click', function () {
+        modal.style.display = 'none';
+        iframe.src = ''; // Clear the iframe content when the modal is closed
+      });
+    });
+
+    // Close modal when clicking outside modal content
+    modal.addEventListener('click', function (event) {
+      if (event.target === modal) {
+        modal.style.display = 'none';
+        iframe.src = ''; // Clear the iframe content when the modal is closed
+      }
+    });
+
+    // Recalculate iframe height when the window is resized
+    window.addEventListener('resize', adjustIframeHeight);
+  });
+</script><a href="#" id="back-to-top" title="Back to top"><img src="http://www.twidgrid.com/img/uparrow.png" width="60px"></a>
+    <script>window.addEventListener('scroll', function () { let b = document.getElementById('back-to-top'); window.scrollY > 300 ? b.style.display = 'block' : b.style.display = 'none' }); document.getElementById('back-to-top').addEventListener('click', function (e) { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }) });</script>
+    <footer class="foot">
+        <div class="block fo-1">TwidGrid is a small web development studio based in Central Malta.<p><a class="btn-4"
+                    href="../../contact.html">Contact Us</a>&#160<a class="btn-4" href="../../donate.html">Donate</a></p>
+            <p>&copy; <span id="current-year"></span> TwidGrid. Est Malta.</p>
+        </div>
+    </footer>
+    <script>document.getElementById("current-year").textContent = new Date().getFullYear();</script>
+</body>
+
+</html>

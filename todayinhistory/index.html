@@ -14,29 +14,6 @@
 
 <link rel="stylesheet" href="../inc/standard.css">
 <link rel="icon" type="image/x-icon" href="img/favicon.png">
-<style>
-    
-    
-    
-    .headx {
-     position: relative;
-     background-size: cover;
-     background-image: url('../img/homepagetodayinhistorybk.jpg');
-     background-position: center;
-     min-height: 400px;
-}
-.head::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background: rgba(0, 0, 0, 0.6);
-}
-
-.head > * {
-    position: relative;
-    z-index: 2;
-}
-</style>
 
 </head><body>
 
@@ -118,7 +95,7 @@ function toggleMenu() {
 <div class="block" style="padding-top: 79px;">
 <h3>Today in History</h3><span class="fo-5">Unlock the Past: Discover What Happened Today in History!</span>
 <p></p><p></p>    
-<div><a class="btn-1" href="index.html">Calendar</a></div>
+
 
 </div></div>
 
@@ -142,19 +119,22 @@ function toggleMenu() {
     align-items: center;
     height: 100vh;
     margin: 0;
+
   }
   
-  .calendar {
+ .calendar {
     width: 350px;
+    max-width: calc(100% - 30px);
     border: 1px solid #ccc;
     border-radius: 10px;
     padding: 20px;
     box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
     display: block;
-    margin-left: auto;
+    margin-left: 0;
     margin-right: auto;
     background-color: white;
-  }
+    box-sizing: border-box;
+}
   
   .header {
     display: flex;
