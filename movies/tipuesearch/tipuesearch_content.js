@@ -1,6 +1,9 @@
 
 var tipuesearch = {"pages": [
 
+{"title": "	The Sticks (2027)	", "text": "	A grieving widow steps up to lead her husband's high school hockey team after a devastating tragedy, helping the surviving players find healing and purpose through the sport they love.	", "img": "img/	The Sticks (2027).webp	", "tags": "		", "note": "		", "url": "data/	The Sticks (2027).html	"},
+{"title": "	The Lord of the Rings: The Hunt for Gollum (2027)	", "text": "	Aragorn's quest to capture Gollum between The Hobbit and Fellowship of the Ring, tracking him to keep the Ring's location from Sauron. The film explores Aragorn's early adventures as a ranger.	", "img": "img/	The Lord of the Rings The Hunt for Gollum (2027).webp	", "tags": "		", "note": "		", "url": "data/	The Lord of the Rings The Hunt for Gollum (2027).html	"},
+
 {"title": "	The Land of Nod (2027)	", "text": "	In the winter of 1967, residents of a remote Arctic town inexplicably begin experiencing the same disturbing night terrors.	", "img": "img/	The Land of Nod (2027).webp	", "tags": "		", "note": "		", "url": "data/	The Land of Nod (2027).html	"},
 {"title": "	How to Train Your Dragon 2 (2027)	", "text": "	Follows the astonishing adventures of Hiccup, a Viking who befriends dragons, the flying creatures while finding and bonding with Valka, his long-lost warrior mother as they continue their journey.	", "img": "img/	How to Train Your Dragon 2 (2027).webp	", "tags": "		", "note": "		", "url": "data/	How to Train Your Dragon 2 (2027).html	"},
 {"title": "	Godzilla x Kong: Supernova (2027)	", "text": "	Godzilla and Kong face off against a cataclysmic threat.	", "img": "img/	Godzilla x Kong Supernova (2027).webp	", "tags": "		", "note": "		", "url": "data/	Godzilla x Kong Supernova (2027).html	"},
