@@ -1,6 +1,15 @@
 
 var tipuesearch = {"pages": [
 
+{"title": "	Live From The Great Divide	", "text": "	Live From The Great Divide is an album by Noah Kahan released in 2026	", "img": "img/	LiveFromTheGreatDivideNoahKahan2026.png	", "tags": "		", "note": "		", "url": "	albums2026.html#:~:text=Live From The Great Divide	"},
+{"title": "	Grand Theft Auto VI: Original Score (Soundtrack)	", "text": "	Grand Theft Auto VI: Original Score (Soundtrack) is an album by Justice released in 2026	", "img": "img/	GrandTheftAutoVIOriginalScore(Soundtrack)Justice2026.png	", "tags": "		", "note": "		", "url": "	albums2026.html#:~:text=Grand Theft Auto VI: Original Score (Soundtrack)	"},
+{"title": "	Back To The Beginning	", "text": "	Back To The Beginning is an album by Ozzy Osbourne & Black Sabbath released in 2026	", "img": "img/	BackToTheBeginningOzzyOsbourne&BlackSabbath2026.png	", "tags": "		", "note": "		", "url": "	albums2026.html#:~:text=Back To The Beginning	"},
+{"title": "	Supercyle: Live, Clancy Breach	", "text": "	Supercyle: Live, Clancy Breach is an album by Twenty One Pilots released in 2026	", "img": "img/	SupercyleLive,ClancyBreachTwentyOnePilots2026.png	", "tags": "		", "note": "		", "url": "	albums2026.html#:~:text=Supercyle: Live, Clancy Breach	"},
+
+{"title": "	miss this christmas	", "text": "	miss this christmas is a song by Olivia Rodrigo released in 2026	", "img": "img/	miss this christmasOlivia Rodrigo2026.png	", "tags": "		", "note": "		", "url": "	2026.html#:~:text=miss this christmas	"},
+{"title": "	My Only Vice	", "text": "	My Only Vice is a song by Justice & The Weeknd released in 2026	", "img": "img/	My Only ViceJustice & The Weeknd2026.png	", "tags": "		", "note": "		", "url": "	2026.html#:~:text=My Only Vice	"},
+{"title": "	Give It All	", "text": "	Give It All is a song by BigXthaPlug released in 2026	", "img": "img/	Give It AllBigXthaPlug2026.png	", "tags": "		", "note": "		", "url": "	2026.html#:~:text=Give It All	"},
+
 {"title": "	Vogue	", "text": "	Vogue is a song by Don Toliver Featuring Tame Impala & FKA Twigs released in 2026	", "img": "img/	NitrousDonToliver2026.png	", "tags": "		", "note": "		", "url": "	2026.html#:~:text=Vogue	"},
 {"title": "	MSG	", "text": "	MSG is a song by Don Toliver Featuring SZA released in 2026	", "img": "img/	NitrousDonToliver2026.png	", "tags": "		", "note": "		", "url": "	2026.html#:~:text=MSG	"},
 {"title": "	Centerstage	", "text": "	Centerstage is a song by Don Toliver Featuring Roy Blair released in 2026	", "img": "img/	NitrousDonToliver2026.png	", "tags": "		", "note": "		", "url": "	2026.html#:~:text=Centerstage	"},
