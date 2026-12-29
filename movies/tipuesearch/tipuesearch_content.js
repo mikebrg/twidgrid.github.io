@@ -1,6 +1,10 @@
 
 var tipuesearch = {"pages": [
 
+{"title": "	King (2026)	", "text": "	A deadly assassin navigates the underworld while confronting high-stakes emotional conflicts and a romantic relationship.	", "img": "img/	King (2026).webp	", "tags": "		", "note": "		", "url": "data/	King (2026).html	"},
+{"title": "	The Legend of Zelda (2027)	", "text": "	A live-action adaptation of the video game franchise. 'The Legend of Zelda' follows Link, a young warrior destined to protect the magical kingdom of Hyrule from the forces of darkness. The land is under threat from Ganon, a ruthless warlord who seeks the Triforce-an ancient relic said to grant limitless power. To stop him, Link must embark on a perilous journey, battling monstrous creatures, exploring treacherous dungeons, and solving intricate puzzles to uncover sacred artifacts that can aid him in his quest.	", "img": "img/	The Legend of Zelda (2027).webp	", "tags": "		", "note": "		", "url": "data/	The Legend of Zelda (2027).html	"},
+{"title": "	Anything But Ghosts (2027)	", "text": "	Two fake paranormal investigators must face actual ghosts while dealing with the deception of their own fraudulent business.	", "img": "img/	Anything But Ghosts (2027).webp	", "tags": "		", "note": "		", "url": "data/	Anything But Ghosts (2027).html	"},
+
 {"title": "	The Sticks (2027)	", "text": "	A grieving widow steps up to lead her husband's high school hockey team after a devastating tragedy, helping the surviving players find healing and purpose through the sport they love.	", "img": "img/	The Sticks (2027).webp	", "tags": "		", "note": "		", "url": "data/	The Sticks (2027).html	"},
 {"title": "	The Lord of the Rings: The Hunt for Gollum (2027)	", "text": "	Aragorn's quest to capture Gollum between The Hobbit and Fellowship of the Ring, tracking him to keep the Ring's location from Sauron. The film explores Aragorn's early adventures as a ranger.	", "img": "img/	The Lord of the Rings The Hunt for Gollum (2027).webp	", "tags": "		", "note": "		", "url": "data/	The Lord of the Rings The Hunt for Gollum (2027).html	"},
 
