@@ -880,3 +880,46 @@ table tr:last-child td:last-child {
             white-space: nowrap;
         }
     }
+
+
+.dropdown {
+    position: relative;
+    display: inline-block;
+     font: 13px/1 'Source Code Pro', monospace;
+}
+
+.dropdown-btn {
+    cursor: pointer;
+    border: none;
+    font: inherit;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: var(--background, white);
+    min-width: 130px;
+    max-height: 350px;
+    overflow-y: auto;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    border-radius: 6px;
+    z-index: 1000;
+}
+
+.dropdown-content a {
+    display: block;
+    padding: 9px 14px;
+    text-decoration: none;
+    color: inherit;
+}
+
+.dropdown-content a:hover {
+    background: rgba(128,128,128,0.15);
+}
+
+.dropdown:hover .dropdown-content,
+.dropdown:focus-within .dropdown-content {
+    display: block;
+}

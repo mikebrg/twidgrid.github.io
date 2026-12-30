@@ -1,6 +1,8 @@
 
 var tipuesearch = {"pages": [
 
+{"title": "	Abominable	", "text": "	Abominable is an album by Jeezy released in 2026	", "img": "img/	AbominableJeezy2026.png	", "tags": "		", "note": "		", "url": "	albums2026.html#abominablejeezy2026	"},
+
 {"title": "	Live From The Great Divide	", "text": "	Live From The Great Divide is an album by Noah Kahan released in 2026	", "img": "img/	LiveFromTheGreatDivideNoahKahan2026.png	", "tags": "		", "note": "		", "url": "	albums2026.html#:~:text=Live From The Great Divide	"},
 {"title": "	Grand Theft Auto VI: Original Score (Soundtrack)	", "text": "	Grand Theft Auto VI: Original Score (Soundtrack) is an album by Justice released in 2026	", "img": "img/	GrandTheftAutoVIOriginalScore(Soundtrack)Justice2026.png	", "tags": "		", "note": "		", "url": "	albums2026.html#:~:text=Grand Theft Auto VI: Original Score (Soundtrack)	"},
 {"title": "	Back To The Beginning	", "text": "	Back To The Beginning is an album by Ozzy Osbourne & Black Sabbath released in 2026	", "img": "img/	BackToTheBeginningOzzyOsbourne&BlackSabbath2026.png	", "tags": "		", "note": "		", "url": "	albums2026.html#:~:text=Back To The Beginning	"},
